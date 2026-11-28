@@ -50,7 +50,7 @@ body{margin:0;height:100%;background:var(--ink);color:var(--cream);
 @keyframes blink{50%{opacity:0}}
 
 /* página 2 */
-.frame{margin:auto 0 28px;width:100%;max-width:min(88vw,52vh,480px);padding:8px;background:var(--ink);
+.frame{margin:auto 0 28px;width:100%;max-width:min(92vw,66vh,640px);padding:8px;background:var(--ink);
   border:4px solid var(--violet);animation:glow 4s ease-in-out infinite;
   box-shadow:0 0 0 4px var(--ink),0 0 0 8px #6b4fb3,0 0 40px rgba(197,139,232,.35)}
 @keyframes glow{50%{box-shadow:0 0 0 4px var(--ink),0 0 0 8px #6b4fb3,0 0 70px rgba(197,139,232,.6)}}
