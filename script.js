@@ -20,7 +20,8 @@ function play(el, speed = 42){
     })();
   });
 }
-['#t1', '#t2', '#t3'].forEach(s => prep($(s)));
+prep($('#t1'));
+['#t2', '#t3'].forEach(s => $(s).textContent = $(s).dataset.text);
 
 /* ---------- brilhos subindo ---------- */
 if (!reduce) document.querySelectorAll('.sparkles').forEach(box => {
@@ -67,7 +68,5 @@ $('#open').addEventListener('click', async () => {
   startMusic();
   $('#p1').classList.add('off');
   const p2 = $('#p2'); p2.classList.remove('off'); p2.classList.add('on');
-  await wait(2200);  await play($('#t2'));
-  await wait(600);   await play($('#t3'));
-  await wait(500);   $('#hearts').classList.add('show');
+ await wait(2000); $('#hearts').classList.add('show');
 });
